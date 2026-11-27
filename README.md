@@ -2,7 +2,7 @@
 
 A modular 2D character kit for [Sehari di Jabodetabek](https://github.com/Riftar/sim-game). The approved overhead style follows the small back-facing character in the original Jakarta neighborhood reference.
 
-The first fit supports two commuter appearances, three shirt colorways, and a removable backpack in four idle views. The same clothes fit both people because their bodies share a pose grid and ground pivot.
+The first fit supports two commuter appearances, three shirt colorways, a removable backpack, and a canvas crossbody in four idle views. The same clothes fit both people because their bodies share a pose grid and ground pivot.
 
 ![Refined commuter fit preview](assets/characters/commuter-reference/preview/swap-preview.png)
 
@@ -12,6 +12,10 @@ The first fit supports two commuter appearances, three shirt colorways, and a re
 - [JSON brief template](assets/characters/commuter-reference/asset-brief.template.json) specifies a new identity, wearable, or fit for an art pass.
 - Open [the offline preview](assets/characters/commuter-reference/preview/index.html) from a local clone to try the swaps. The checked-in PNGs and catalog are enough to run it.
 - [Original source art and prompts](assets/characters/commuter-reference/source) records the ImageGen trial and refinement. You can rebuild the kit from the saved source without calling ImageGen.
+
+## Sample accessory
+
+The [canvas crossbody sample](examples/canvas-crossbody/README.md) shows an accessory going from ImageGen source to fitted layers and a catalog entry. Run `npm run build:sample` to rebuild it and `npm run verify` to check its fit across both people, all three shirts, and all four directions.
 
 ## Tools and game integration
 

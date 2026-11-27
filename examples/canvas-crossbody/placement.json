@@ -1,0 +1,74 @@
+{
+  "back": {
+    "maxSize": [
+      19,
+      21
+    ],
+    "position": [
+      24,
+      83
+    ],
+    "track": "front",
+    "strap": "M61 64 Q53 75 44 80 L37 89",
+    "crop": {
+      "left": 269,
+      "top": 238,
+      "width": 183,
+      "height": 210
+    }
+  },
+  "front": {
+    "maxSize": [
+      20,
+      22
+    ],
+    "position": [
+      53,
+      84
+    ],
+    "track": "front",
+    "strap": "M36 65 Q47 75 56 85 L63 89",
+    "crop": {
+      "left": 787,
+      "top": 238,
+      "width": 184,
+      "height": 210
+    }
+  },
+  "left": {
+    "maxSize": [
+      15,
+      20
+    ],
+    "position": [
+      48,
+      83
+    ],
+    "track": "front",
+    "strap": "M51 64 L48 71 L53 81 L55 87",
+    "crop": {
+      "left": 289,
+      "top": 787,
+      "width": 111,
+      "height": 229
+    }
+  },
+  "right": {
+    "maxSize": [
+      16,
+      20
+    ],
+    "position": [
+      23,
+      84
+    ],
+    "track": "rear",
+    "strap": "M44 65 L42 73 L40 83",
+    "crop": {
+      "left": 841,
+      "top": 787,
+      "width": 112,
+      "height": 229
+    }
+  }
+}

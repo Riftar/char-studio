@@ -4,7 +4,9 @@
   "private": true,
   "description": "Modular pixel-art character kit for Sehari di Jabodetabek",
   "scripts": {
-    "build": "node tools/build_commuter_reference.cjs"
+    "build": "node tools/build_commuter_reference.cjs",
+    "build:sample": "node examples/canvas-crossbody/build.cjs && npm run build",
+    "verify": "node examples/canvas-crossbody/verify.cjs"
   },
   "engines": {
     "node": ">=20.9.0"

@@ -1,1 +1,11 @@
-{}
+{
+  "canvas-crossbody": {
+    "name": "Canvas crossbody",
+    "slot": "bag",
+    "fits": ["commuter-straight-v1"],
+    "tracks": {
+      "bag-rear": "layers/canvas-crossbody-rear.png",
+      "bag-front": "layers/canvas-crossbody-front.png"
+    }
+  }
+}
