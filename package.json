@@ -1,0 +1,15 @@
+{
+  "name": "jabodetabek-character-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Modular pixel-art character kit for Sehari di Jabodetabek",
+  "scripts": {
+    "build": "node tools/build_commuter_reference.cjs"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "devDependencies": {
+    "sharp": "0.35.5"
+  }
+}

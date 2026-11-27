@@ -1,0 +1,38 @@
+# Jabodetabek Character Kit
+
+A modular 2D character kit for [Sehari di Jabodetabek](https://github.com/Riftar/sim-game). The approved overhead style follows the small back-facing character in the original Jakarta neighborhood reference.
+
+The first fit supports two commuter appearances, three shirt colorways, and a removable backpack in four idle views. The same clothes fit both people because their bodies share a pose grid and ground pivot.
+
+![Refined commuter fit preview](assets/characters/commuter-reference/preview/swap-preview.png)
+
+## Use the kit
+
+- [Character authoring guide](assets/characters/commuter-reference/CHARACTER-AUTHORING-GUIDE.md) covers reference matching, prompts, fit geometry, layering, and approval checks.
+- [JSON brief template](assets/characters/commuter-reference/asset-brief.template.json) specifies a new identity, wearable, or fit for an art pass.
+- Open [the offline preview](assets/characters/commuter-reference/preview/index.html) from a local clone to try the swaps. The checked-in PNGs and catalog are enough to run it.
+- [Original source art and prompts](assets/characters/commuter-reference/source) records the ImageGen trial and refinement. You can rebuild the kit from the saved source without calling ImageGen.
+
+## Tools and game integration
+
+The **sprite builder** aligns saved artwork to the shared frame grid and exports transparent layers and a versioned catalog. To add an authored item, put the PNG in `layers/`, register its slot, fit, and tracks in [items.extra.json](assets/characters/commuter-reference/items.extra.json), and rebuild. The builder checks dimensions and alpha.
+
+```sh
+npm ci
+npm run build
+```
+
+The **wardrobe resolver** is dependency-free JavaScript. It accepts a fit, item selections, facing, and pose and returns ordered atlas draw commands. Engines can call it directly in JavaScript or port it using the same JSON schema.
+
+```js
+const catalog = require("./assets/characters/commuter-reference/catalog.json");
+const rig = require("./assets/characters/commuter-reference/rig.js")(catalog);
+const layers = rig.resolve({
+  fit: "commuter-straight-v1",
+  items: { body: "commuter-02", top: "shirt-navy", bag: "day-backpack" }
+}, "left", "idle");
+// Draw each file and sourceRect in order at the actor's ground position,
+// offset by catalog.origin / catalog.pixelsPerWorldUnit.
+```
+
+The fit kit handles wardrobe compatibility, depth, and sprite-frame selection. Movement, animation timing, and gameplay live in the game. Additional poses and clothing cuts require aligned artwork before they can be equipped.

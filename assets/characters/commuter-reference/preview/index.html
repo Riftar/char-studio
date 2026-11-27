@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jabodetabek commuter fit test</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#192722;color:#f4ead0;font:16px system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:24px}h1{font-size:clamp(27px,5vw,43px);margin:0 0 8px;letter-spacing:-.8px}
+p{color:#ccd1bd;margin:8px 0 18px;line-height:1.5}.controls{display:flex;gap:12px 18px;flex-wrap:wrap;align-items:end;margin:16px 0}
+label{font-size:14px;font-weight:650}select,button{display:block;margin-top:5px;background:#30453b;color:#f4ead0;border:1px solid #819182;border-radius:6px;padding:7px 12px;font:inherit}
+canvas{display:block;width:100%;height:auto;image-rendering:pixelated;border:1px solid #647569;border-radius:8px}
+.caption{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center;font-size:14px;margin:8px 0 15px}
+h2{font-size:18px;margin-bottom:10px}#status:empty{display:none}
+</style>
+<main><h1>Jabodetabek commuter fit test</h1>
+<p>Swap an outfit piece on the same commuter. The four idle views share a ground pivot and a fixed body fit.</p>
+<div class="controls">
+<label>Person<select id="person"></select></label>
+<label>Shirt<select id="shirt"></select></label>
+<label>Bag<select id="bag"></select></label>
+<button type="button" id="reset">Reset outfit</button>
+</div>
+<canvas id="turntable" width="768" height="193" aria-label="Back, front, left and right views of the selected outfit"></canvas>
+<div class="caption"><span>Back</span><span>Front</span><span>Left</span><span>Right</span></div>
+<h2>Gameplay scale</h2>
+<canvas id="scene" width="900" height="360" aria-label="Selected commuter in a street scene with refined Jakarta storefronts"></canvas>
+<p id="status" role="status">Loading sprite layers…</p>
+</main>
+<script src="../rig.js"></script>
+<script src="catalog.js"></script>
+<script src="demo.js"></script>
+</html>

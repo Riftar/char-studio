@@ -1,0 +1,27 @@
+{
+  "id": "unique-kebab-case-id",
+  "purpose": "wearable",
+  "style": "jabodetabek-overhead-v1",
+  "fit": "commuter-straight-v1",
+  "slot": "top",
+  "references": {
+    "street_style": "source/street-style-board.png",
+    "fit_turnaround": "source/approved-turnaround.png",
+    "keep": ["camera", "actor scale", "pose", "ground pivot", "anatomy", "light direction"]
+  },
+  "subject": "Describe the fabric, silhouette, materials, and two or three visual cues.",
+  "wear_layer": {
+    "tracks": ["top"],
+    "hides_tracks": [],
+    "coverage": "State which joints or body area the item covers.",
+    "must_not_change": ["face", "hair", "hands", "bottoms", "shoes", "position"]
+  },
+  "output": {
+    "source": "transparent PNG",
+    "directions": ["back", "front", "left", "right"],
+    "poses": ["idle"],
+    "frame_px": [96, 144],
+    "origin_px": [48, 132],
+    "pixels_per_world_unit": 3
+  }
+}
