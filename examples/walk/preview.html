@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jabodetabek Animation Workbench</title>
+<style>
+:root{font:16px system-ui,sans-serif;color:#f4eacf;background:#192722;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0}main{max-width:1170px;margin:auto;padding:24px}h1{font-size:clamp(26px,5vw,47px);letter-spacing:-1px;margin:0}p{color:#c6d0bb;margin:5px 0 20px}
+.layout{display:grid;grid-template-columns: minmax(0,2fr) minmax(260px,1fr);gap:18px}fieldset{padding:12px;border:1px solid #5d7164;border-radius:8px;margin:0 0 11px}legend{font-weight:700;padding:0 6px}
+label{font-size:13px;display:block;font-weight:600;margin-bottom:8px}
+button,select,input{color:#f4eacf;background:#2c4037;border:1px solid #6a8273;padding:7px;border-radius:5px;font:inherit}
+select{display:block;width:100%;margin-top:3px}button{cursor:pointer}button[aria-pressed=true]{background:#e8ce94;color:#25352b}input[type=range]{width:100%;accent-color:#e8ce94}
+canvas{width:100%;height:auto;display:block;image-rendering:pixelated;border:1px solid #5d7164;border-radius:8px}
+#timeline{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0 18px}
+#timeline button{font-size:12px}#status{margin-top:10px}
+@media(max-width:720px){main{padding:13px}.layout{grid-template-columns:1fr}}
+</style>
+<main>
+<h1>Jabodetabek Animation Workbench</h1>
+<p>Preview everyday movement and interactions at gameplay scale. Scrub any clip frame by frame.</p>
+<div class="layout">
+ <section>
+  <canvas id="street" width="1152" height="432" aria-label="Character animation beside a Jakarta toko"></canvas>
+  <div id="timeline" aria-label="Animation frames"></div>
+  <canvas id="turntable" width="576" height="166" aria-label="Selected frame shown from all four directions"></canvas>
+ </section>
+ <section>
+  <fieldset><legend>Character</legend>
+   <label>Person<select id="person"></select></label>
+   <label>Shirt<select id="top"></select></label>
+   <label>Bag<select id="bag"></select></label>
+  </fieldset>
+  <fieldset><legend>Playback</legend>
+   <label>Clip<select id="clip"></select></label>
+   <label>Facing<select id="direction"></select></label>
+   <label>Speed <output id="speed-value">1×</output><input id="speed" type="range" min="0.25" max="2" step="0.25" value="1"></label>
+   <label><input id="travel" type="checkbox" checked> Move across the scene</label>
+   <button id="toggle" type="button" aria-pressed="true">Pause</button>
+  </fieldset>
+ </section>
+</div>
+<p id="status" role="status">Loading animation atlases…</p>
+</main>
+<!-- inline-workbench -->
+</html>

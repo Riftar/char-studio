@@ -1,0 +1,309 @@
+{
+  "catalog": "../../assets/characters/commuter-reference/catalog.json",
+  "poses": [
+    "idle",
+    "contact-a",
+    "down-a",
+    "pass-a",
+    "contact-b",
+    "down-b",
+    "pass-b",
+    "wait-breathe",
+    "wait-shift",
+    "wave-rise",
+    "wave-open",
+    "wave-flick",
+    "tap-ready",
+    "tap-reach",
+    "tap-contact"
+  ],
+  "animations": {
+    "idle": {
+      "frames": [
+        "idle"
+      ],
+      "durationsMs": [
+        1000
+      ],
+      "loop": true
+    },
+    "walk": {
+      "frames": [
+        "contact-a",
+        "down-a",
+        "pass-a",
+        "contact-b",
+        "down-b",
+        "pass-b"
+      ],
+      "durationsMs": [
+        95,
+        80,
+        100,
+        95,
+        80,
+        100
+      ],
+      "loop": true
+    },
+    "wait": {
+      "frames": [
+        "idle",
+        "wait-breathe",
+        "wait-shift",
+        "wait-breathe"
+      ],
+      "durationsMs": [
+        1050,
+        370,
+        550,
+        390
+      ],
+      "loop": true
+    },
+    "wave": {
+      "frames": [
+        "idle",
+        "wave-rise",
+        "wave-open",
+        "wave-flick",
+        "wave-open",
+        "wave-rise",
+        "idle"
+      ],
+      "durationsMs": [
+        100,
+        115,
+        120,
+        110,
+        130,
+        145,
+        130
+      ],
+      "loop": false
+    },
+    "ticket-tap": {
+      "frames": [
+        "idle",
+        "tap-ready",
+        "tap-reach",
+        "tap-contact",
+        "tap-reach",
+        "tap-ready",
+        "idle"
+      ],
+      "durationsMs": [
+        110,
+        130,
+        115,
+        205,
+        100,
+        125,
+        140
+      ],
+      "loop": false
+    }
+  },
+  "procedural": {
+    "legStart": 103,
+    "sole": 132,
+    "poses": {
+      "idle": {
+        "bob": 0,
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ]
+      },
+      "contact-a": {
+        "bob": 0,
+        "a": [
+          -7,
+          0
+        ],
+        "b": [
+          7,
+          2
+        ]
+      },
+      "down-a": {
+        "bob": 1,
+        "a": [
+          -3,
+          0
+        ],
+        "b": [
+          5,
+          5
+        ]
+      },
+      "pass-a": {
+        "bob": -2,
+        "a": [
+          1,
+          0
+        ],
+        "b": [
+          -1,
+          6
+        ]
+      },
+      "contact-b": {
+        "bob": 0,
+        "a": [
+          7,
+          2
+        ],
+        "b": [
+          -7,
+          0
+        ]
+      },
+      "down-b": {
+        "bob": 1,
+        "a": [
+          5,
+          5
+        ],
+        "b": [
+          -3,
+          0
+        ]
+      },
+      "pass-b": {
+        "bob": -2,
+        "a": [
+          -1,
+          6
+        ],
+        "b": [
+          1,
+          0
+        ]
+      },
+      "wait-breathe": {
+        "bob": -1,
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ],
+        "lean": 0
+      },
+      "wait-shift": {
+        "bob": 0,
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ],
+        "lean": 2
+      },
+      "wave-rise": {
+        "bob": 0,
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ],
+        "lean": 0,
+        "gesture": "wave-rise"
+      },
+      "wave-open": {
+        "bob": -1,
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ],
+        "lean": 1,
+        "gesture": "wave-open"
+      },
+      "wave-flick": {
+        "bob": -1,
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ],
+        "lean": 1,
+        "gesture": "wave-flick"
+      },
+      "tap-ready": {
+        "bob": 0,
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ],
+        "lean": 1,
+        "gesture": "tap-ready"
+      },
+      "tap-reach": {
+        "bob": 1,
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ],
+        "lean": 3,
+        "gesture": "tap-reach"
+      },
+      "tap-contact": {
+        "bob": 1,
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0
+        ],
+        "lean": 4,
+        "gesture": "tap-contact"
+      }
+    }
+  },
+  "fixedActors": {
+    "ojek": {
+      "name": "Ojek courier",
+      "file": "npc-idle/ojek.png",
+      "legStart": 103
+    },
+    "commuter": {
+      "name": "KRL commuter",
+      "file": "npc-idle/commuter.png",
+      "legStart": 119
+    },
+    "toko": {
+      "name": "Toko galon shopkeeper",
+      "file": "npc-idle/toko.png",
+      "legStart": 109
+    }
+  }
+}

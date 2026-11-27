@@ -1,0 +1,7 @@
+{
+  "commuter": {"fit":"commuter-straight-v1","items":{"body":"commuter-01","top":"shirt-cream","bag":"canvas-crossbody"}},
+  "gray-haired-commuter": {"fit":"commuter-straight-v1","items":{"body":"commuter-02","top":"shirt-moss","bag":"day-backpack"}},
+  "ojek-courier": {"fit":"npc-ojek","items":{}},
+  "krl-commuter": {"fit":"npc-commuter","items":{}},
+  "toko-shopkeeper": {"fit":"npc-toko","items":{}}
+}

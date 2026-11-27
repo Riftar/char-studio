@@ -1,4 +1,4 @@
-# Jabodetabek Character Kit
+# Char Studio
 
 A modular 2D character kit for [Sehari di Jabodetabek](https://github.com/Riftar/sim-game). The approved overhead style follows the small back-facing character in the original Jakarta neighborhood reference.
 
@@ -12,6 +12,10 @@ The first fit supports two commuter appearances, three shirt colorways, a remova
 - [JSON brief template](assets/characters/commuter-reference/asset-brief.template.json) specifies a new identity, wearable, or fit for an art pass.
 - Open [the offline preview](assets/characters/commuter-reference/preview/index.html) from a local clone to try the swaps. The checked-in PNGs and catalog are enough to run it.
 - [Original source art and prompts](assets/characters/commuter-reference/source) records the ImageGen trial and refinement. You can rebuild the kit from the saved source without calling ImageGen.
+
+## Animation
+
+The [animation tools](animation/README.md) compile authored sprite frames or a procedural draft into fit-compatible atlases. Run `npm run build:animation` to build the offline workbench, then `npm run verify:animation` to check playback and frame import. Run `npm run export:game` to bake the cast into sprite sheets and a timing manifest for the game.
 
 ## Sample accessory
 
