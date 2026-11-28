@@ -2,3 +2,7 @@
 node_modules/
 
 /examples/walk/generated/
+
+/building-studio/game-export/
+/building-studio/kit.json
+/building-studio/modules/

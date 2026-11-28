@@ -1,0 +1,693 @@
+{
+  "version": 2,
+  "palettes": {
+    "roof": {
+      "original": null,
+      "russet": [
+        171,
+        88,
+        61
+      ],
+      "slate": [
+        79,
+        105,
+        117
+      ],
+      "moss": [
+        97,
+        117,
+        91
+      ]
+    },
+    "walls": {
+      "original": null,
+      "sand": [
+        202,
+        172,
+        130
+      ],
+      "sage": [
+        133,
+        165,
+        142
+      ],
+      "chalk": [
+        196,
+        199,
+        188
+      ]
+    }
+  },
+  "buildingSource": "building-sheet.png",
+  "objectSource": "object-sheet.png",
+  "buildings": {
+    "bakery": {
+      "width": 122,
+      "height": 117,
+      "roofCut": 36,
+      "threshold": [
+        -5,
+        1
+      ],
+      "trim": [
+        "plaque",
+        "awning",
+        "ac",
+        "none"
+      ],
+      "plaqueX": -4,
+      "plaqueY": 44,
+      "awningY": 44,
+      "acY": 74,
+      "openings": {
+        "door": [
+          [
+            47,
+            55,
+            28,
+            47
+          ]
+        ],
+        "window": [
+          [
+            17,
+            55,
+            28,
+            30
+          ],
+          [
+            77,
+            55,
+            26,
+            30
+          ]
+        ]
+      },
+      "doors": [
+        "original",
+        "teal",
+        "timber",
+        "shutter"
+      ],
+      "windows": [
+        "original",
+        "glazed",
+        "louvered",
+        "grille"
+      ]
+    },
+    "repair": {
+      "width": 123,
+      "height": 117,
+      "roofCut": 39,
+      "threshold": [
+        -16,
+        1
+      ],
+      "trim": [
+        "plaque",
+        "ac",
+        "antenna",
+        "none"
+      ],
+      "plaqueX": -8,
+      "plaqueY": 46,
+      "acY": 70,
+      "openings": {
+        "door": [
+          [
+            18,
+            57,
+            61,
+            47
+          ]
+        ],
+        "window": [
+          [
+            84,
+            57,
+            21,
+            23
+          ]
+        ]
+      },
+      "doors": [
+        "original",
+        "teal",
+        "timber",
+        "shutter"
+      ],
+      "windows": [
+        "original",
+        "glazed",
+        "louvered",
+        "grille"
+      ]
+    },
+    "recycling": {
+      "width": 128,
+      "height": 117,
+      "roofCut": 45,
+      "threshold": [
+        0,
+        1
+      ],
+      "trim": [
+        "plaque",
+        "none"
+      ],
+      "cell": {
+        "left": 0,
+        "top": 627,
+        "width": 606,
+        "height": 627
+      },
+      "plaqueX": -6,
+      "plaqueY": 53,
+      "openings": {
+        "door": [
+          [
+            35,
+            63,
+            57,
+            50
+          ]
+        ],
+        "window": [
+          [
+            17,
+            63,
+            17,
+            21
+          ],
+          [
+            92,
+            63,
+            18,
+            21
+          ]
+        ]
+      },
+      "doors": [
+        "original",
+        "teal",
+        "timber",
+        "shutter"
+      ],
+      "windows": [
+        "original",
+        "glazed",
+        "louvered",
+        "grille"
+      ]
+    },
+    "hall": {
+      "width": 130,
+      "height": 123,
+      "roofCut": 44,
+      "threshold": [
+        0,
+        1
+      ],
+      "trim": [
+        "plaque",
+        "awning",
+        "none"
+      ],
+      "cell": {
+        "left": 606,
+        "top": 627,
+        "width": 648,
+        "height": 627
+      },
+      "plaqueX": -5,
+      "plaqueY": 52,
+      "awningY": 53,
+      "openings": {
+        "door": [
+          [
+            53,
+            61,
+            26,
+            38
+          ]
+        ],
+        "window": [
+          [
+            29,
+            62,
+            17,
+            17
+          ],
+          [
+            87,
+            62,
+            17,
+            17
+          ]
+        ]
+      },
+      "doors": [
+        "original",
+        "teal",
+        "timber",
+        "shutter"
+      ],
+      "windows": [
+        "original",
+        "glazed",
+        "louvered",
+        "grille"
+      ]
+    },
+    "melawai-ramen": {
+      "source": "blok-m-buildings.png",
+      "cellIndex": 0,
+      "cell": {
+        "left": 140,
+        "top": 29,
+        "width": 365,
+        "height": 655
+      },
+      "width": 102,
+      "height": 176,
+      "roofCut": 32,
+      "threshold": [
+        -4,
+        1
+      ],
+      "trim": [
+        "none",
+        "plaque",
+        "antenna"
+      ],
+      "openings": {
+        "door": [
+          [
+            39,
+            145,
+            17,
+            36
+          ]
+        ],
+        "window": [
+          [
+            15,
+            45,
+            20,
+            29
+          ],
+          [
+            36,
+            45,
+            21,
+            29
+          ],
+          [
+            57,
+            45,
+            21,
+            29
+          ],
+          [
+            15,
+            87,
+            20,
+            28
+          ],
+          [
+            36,
+            87,
+            21,
+            28
+          ],
+          [
+            57,
+            87,
+            21,
+            28
+          ]
+        ]
+      },
+      "doors": [
+        "original",
+        "teal",
+        "timber",
+        "shutter"
+      ],
+      "windows": [
+        "original",
+        "glazed",
+        "louvered",
+        "grille"
+      ],
+      "plaqueY": 120,
+      "plaqueX": -4
+    },
+    "blok-m-thrift": {
+      "source": "blok-m-buildings.png",
+      "cellIndex": 1,
+      "cell": {
+        "left": 691,
+        "top": 105,
+        "width": 460,
+        "height": 579
+      },
+      "width": 114,
+      "height": 143,
+      "roofCut": 34,
+      "threshold": [
+        -3,
+        1
+      ],
+      "trim": [
+        "none",
+        "ac",
+        "antenna"
+      ],
+      "openings": {
+        "door": [
+          [
+            47,
+            99,
+            23,
+            50
+          ]
+        ],
+        "window": [
+          [
+            18,
+            44,
+            29,
+            32
+          ],
+          [
+            48,
+            44,
+            26,
+            32
+          ],
+          [
+            75,
+            44,
+            27,
+            32
+          ]
+        ]
+      },
+      "doors": [
+        "original",
+        "teal",
+        "timber",
+        "shutter"
+      ],
+      "windows": [
+        "original",
+        "glazed",
+        "louvered",
+        "grille"
+      ],
+      "acY": 75
+    },
+    "blok-m-venue": {
+      "source": "blok-m-buildings.png",
+      "cellIndex": 2,
+      "cell": {
+        "left": 20,
+        "top": 749,
+        "width": 601,
+        "height": 424
+      },
+      "width": 152,
+      "height": 115,
+      "roofCut": 38,
+      "threshold": [
+        0,
+        1
+      ],
+      "trim": [
+        "none",
+        "awning",
+        "antenna"
+      ],
+      "openings": {
+        "door": [
+          [
+            60,
+            56,
+            38,
+            34
+          ]
+        ],
+        "window": [
+          [
+            21,
+            56,
+            33,
+            28
+          ],
+          [
+            105,
+            56,
+            35,
+            28
+          ]
+        ]
+      },
+      "doors": [
+        "original",
+        "teal",
+        "timber",
+        "shutter"
+      ],
+      "windows": [
+        "original",
+        "glazed",
+        "louvered",
+        "grille"
+      ],
+      "awningY": 46,
+      "awningSize": [
+        106,
+        21
+      ]
+    },
+    "blok-m-mrt": {
+      "source": "blok-m-buildings.png",
+      "cellIndex": 3,
+      "cell": {
+        "left": 634,
+        "top": 808,
+        "width": 605,
+        "height": 367
+      },
+      "width": 150,
+      "height": 100,
+      "roofCut": 25,
+      "threshold": [
+        1,
+        1
+      ],
+      "trim": [
+        "none"
+      ],
+      "openings": {
+        "door": [],
+        "window": [
+          [
+            21,
+            41,
+            26,
+            30
+          ],
+          [
+            115,
+            42,
+            25,
+            28
+          ]
+        ]
+      },
+      "doors": [
+        "original"
+      ],
+      "windows": [
+        "original",
+        "glazed",
+        "louvered",
+        "grille"
+      ]
+    }
+  },
+  "objects": {
+    "bread-tray": {
+      "size": [
+        31,
+        18
+      ],
+      "footprint": null,
+      "layer": "object"
+    },
+    "table-fan": {
+      "size": [
+        24,
+        28
+      ],
+      "footprint": null,
+      "layer": "object"
+    },
+    "cardboard-bundles": {
+      "size": [
+        33,
+        24
+      ],
+      "footprint": [
+        -12,
+        -9,
+        24,
+        9
+      ],
+      "layer": "object"
+    },
+    "handcart": {
+      "size": [
+        46,
+        33
+      ],
+      "footprint": [
+        -17,
+        -15,
+        34,
+        15
+      ],
+      "layer": "object"
+    },
+    "sorting-station": {
+      "size": [
+        49,
+        40
+      ],
+      "footprint": [
+        -20,
+        -13,
+        40,
+        13
+      ],
+      "layer": "object"
+    },
+    "blank-plaque": {
+      "size": [
+        39,
+        12
+      ],
+      "footprint": null,
+      "layer": "overhead"
+    },
+    "ac-condenser": {
+      "size": [
+        27,
+        18
+      ],
+      "footprint": null,
+      "layer": "overhead"
+    },
+    "roof-antenna": {
+      "size": [
+        33,
+        32
+      ],
+      "footprint": null,
+      "layer": "overhead"
+    },
+    "flower-planter": {
+      "size": [
+        29,
+        36
+      ],
+      "footprint": [
+        -8,
+        -7,
+        16,
+        7
+      ],
+      "layer": "object"
+    }
+  },
+  "dimensions": {
+    "width": {
+      "narrow": 0.9,
+      "standard": 1,
+      "wide": 1.16
+    },
+    "height": {
+      "compact": 0.9,
+      "standard": 1,
+      "tall": 1.2
+    }
+  },
+  "openingModules": {
+    "door": {
+      "teal": {
+        "source": "bakery",
+        "box": [
+          47,
+          55,
+          28,
+          47
+        ]
+      },
+      "timber": {
+        "source": "hall",
+        "box": [
+          54,
+          62,
+          24,
+          36
+        ],
+        "tint": [
+          170,
+          111,
+          68
+        ]
+      },
+      "shutter": {
+        "source": "repair",
+        "box": [
+          21,
+          58,
+          55,
+          10
+        ]
+      }
+    },
+    "window": {
+      "glazed": {
+        "source": "bakery",
+        "box": [
+          18,
+          56,
+          26,
+          29
+        ]
+      },
+      "louvered": {
+        "source": "repair",
+        "box": [
+          85,
+          58,
+          19,
+          21
+        ]
+      },
+      "grille": {
+        "source": "recycling",
+        "box": [
+          19,
+          64,
+          15,
+          19
+        ]
+      }
+    }
+  }
+}

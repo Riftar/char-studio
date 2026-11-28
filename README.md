@@ -13,6 +13,12 @@ The first fit supports two commuter appearances, three shirt colorways, a remova
 - Open [the offline preview](assets/characters/commuter-reference/preview/index.html) from a local clone to try the swaps. The checked-in PNGs and catalog are enough to run it.
 - [Original source art and prompts](assets/characters/commuter-reference/source) records the ImageGen trial and refinement. You can rebuild the kit from the saved source without calling ImageGen.
 
+## Building Studio
+
+The [Building Studio](building-studio/README.md) uses a seed and compatible parts to compose editable Jakarta exteriors. The Blok M set includes a ramen ruko, a thrift and record shop, an M Bloc–inspired creative venue, and an MRT stair entrance. Open the [standalone preview](building-studio/preview/studio.html) from a local checkout to edit or export buildings.
+
+From this repository root, install dependencies with `npm ci`, then run `npm run build:buildings` and `npm run verify:buildings`. The studio exports PNGs and layout data for [sim-game](https://github.com/Riftar/sim-game/tree/main/assets/game/places).
+
 ## Animation
 
 The [animation tools](animation/README.md) compile authored sprite frames or a procedural draft into fit-compatible atlases. Run `npm run build:animation` to build the offline workbench, then `npm run verify:animation` to check playback and frame import. Run `npm run export:game` to bake the cast into sprite sheets and a timing manifest for the game.

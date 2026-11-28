@@ -1,0 +1,7 @@
+{
+  "name": "jabodetabek-building-studio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {"build": "node tools/build.cjs", "verify": "node tools/verify.cjs"},
+  "devDependencies": {"sharp": "0.35.5"}
+}

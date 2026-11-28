@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jabodetabek Building Studio</title>
+<style>
+:root{color:#eeebdc;background:#172720;font:16px system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0}main{max-width:1120px;margin:auto;padding:28px}
+h1,h2,p{margin:0}h1{font-size:clamp(29px,5vw,45px);letter-spacing:-.035em}h2{font-size:20px;margin-bottom:10px}
+header{margin-bottom:24px}.layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(285px,1fr);gap:20px}
+section{min-width:0}.panel{padding:16px;border:1px solid #526b5c;border-radius:10px;background:#20352a}
+canvas{display:block;width:100%;height:auto;image-rendering:pixelated;border:1px solid #516a5c;border-radius:6px}
+label{font-size:14px;font-weight:650}
+select,input,button{color:inherit;font:inherit;background:#294235;border:1px solid #6c8675;border-radius:5px;padding:7px}
+select,input:not([type=checkbox]){display:block;margin-top:4px;width:100%;min-width:0}
+button{cursor:pointer}button.primary{background:#ead1a0;color:#26362a;border-color:#ead1a0;font-weight:750}
+.row,.actions{display:flex;align-items:end;gap:9px;flex-wrap:wrap;margin-bottom:12px}.row>*{flex:1}.actions>*{flex:none}
+.parts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+fieldset{padding:0;border:0;margin:0}#hook,#status{font-size:14px;color:#c6d2bb;margin:10px 0}
+#builder{max-width:242px;max-height:275px;object-fit:contain;margin:0 auto 12px}
+.row .family-selector{flex-basis:100%}
+.hint{font-size:13px;color:#becab5;line-height:1.35;margin:0 0 12px}
+.row .seed-action{flex:none}
+.actions{margin-bottom:0}
+[hidden]{display:none!important}.preview-options{display:flex;flex-wrap:wrap;gap:6px 15px}
+@media(max-width:720px){main{padding:15px}.layout{grid-template-columns:1fr}.panel{max-width:none}}
+</style>
+<main>
+<header><h1>Jabodetabek Building Studio</h1></header>
+<div class="layout">
+  <section aria-labelledby="places"><h2 id="places">Place preview</h2>
+    <div class="row">
+      <label>Location<select id="place"></select></label>
+      <label>State<select id="state"></select></label>
+    </div>
+    <canvas id="scene" width="400" height="230" aria-label="Neighborhood layout preview"></canvas>
+    <p id="hook"></p>
+    <div class="preview-options">
+      <label><input type="checkbox" id="points"> Show route and interaction points</label>
+      <label><input type="checkbox" id="live-place"> Preview edits in a matching building</label>
+    </div>
+  </section>
+  <section class="panel" aria-labelledby="compose"><h2 id="compose">Compose a building</h2>
+    <canvas id="builder" width="140" height="140" aria-label="Building generated from the selected recipe"></canvas>
+    <div class="row">
+      <label class="family-selector">Family<select id="family"></select></label>
+      <label>Seed<input id="seed" value="melawai-01" autocomplete="off" spellcheck="false"></label>
+      <button type="button" id="shuffle" class="seed-action">New seed</button>
+    </div>
+    <p class="hint">The preview updates as you type. “From seed” lets that setting vary. A fixed choice stays selected.</p>
+    <div class="parts">
+      <label>Width<select id="width"></select></label>
+      <label>Wall height<select id="height"></select></label>
+      <label>Window type<select id="window"></select></label>
+      <label>Door type<select id="door"></select></label>
+      <label>Roof color<select id="roof"></select></label>
+      <label>Roof profile<select id="roof-profile"></select></label>
+      <label>Walls<select id="walls"></select></label>
+      <label>Fitting<select id="trim"></select></label>
+    </div>
+    <p id="resolved" class="hint" aria-live="polite"></p>
+    <div class="actions">
+      <button type="button" id="png" class="primary">Save PNG</button>
+      <button type="button" id="json">Save recipe</button>
+      <button type="button" id="load">Load recipe</button>
+      <input type="file" id="recipe-file" hidden accept=".json,application/json">
+    </div>
+  </section>
+</div>
+<p id="status" role="status">Loading sprite artwork…</p>
+</main>
+<!-- STUDIO -->
+</html>

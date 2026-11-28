@@ -9,7 +9,9 @@
     "verify": "node examples/canvas-crossbody/verify.cjs",
     "build:animation": "node tools/build_animation.cjs examples/walk/animation.json examples/walk/generated && node examples/walk/build-preview.cjs",
     "verify:animation": "node examples/walk/verify.cjs",
-    "export:game": "node tools/export_game_sprites.cjs examples/walk/generated/catalog.json examples/walk/game-cast.json examples/walk/generated/game"
+    "export:game": "node tools/export_game_sprites.cjs examples/walk/generated/catalog.json examples/walk/game-cast.json examples/walk/generated/game",
+    "build:buildings": "node building-studio/tools/build.cjs",
+    "verify:buildings": "node building-studio/tools/verify.cjs"
   },
   "engines": {
     "node": ">=20.9.0"
