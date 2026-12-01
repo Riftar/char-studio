@@ -19,6 +19,12 @@ The [Building Studio](building-studio/README.md) uses a seed and compatible part
 
 From this repository root, install dependencies with `npm ci`, then run `npm run build:buildings` and `npm run verify:buildings`. The studio exports PNGs and layout data for [sim-game](https://github.com/Riftar/sim-game/tree/main/assets/game/places).
 
+## City layout assets
+
+The [City Layout inputs](city-layout/README.md) include SimLife’s full Jakarta
+map extract and a small Blok M example with connected streets and a map of
+areas to keep clear.
+
 ## Animation
 
 The [animation tools](animation/README.md) compile authored sprite frames or a procedural draft into fit-compatible atlases. Run `npm run build:animation` to build the offline workbench, then `npm run verify:animation` to check playback and frame import. Run `npm run export:game` to bake the cast into sprite sheets and a timing manifest for the game.
