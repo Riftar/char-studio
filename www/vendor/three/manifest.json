@@ -1,0 +1,23 @@
+{
+  "name": "three",
+  "version": "0.187.0",
+  "tag": "r187",
+  "license": "MIT",
+  "files": {
+    "three.module.js": {
+      "bytes": 658900,
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "source": "https://raw.githubusercontent.com/mrdoob/three.js/r187/build/three.module.js"
+    },
+    "three.core.js": {
+      "bytes": 1474799,
+      "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+      "source": "https://raw.githubusercontent.com/mrdoob/three.js/r187/build/three.core.js"
+    },
+    "LICENSE": {
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+      "source": "https://raw.githubusercontent.com/mrdoob/three.js/r187/LICENSE"
+    }
+  }
+}

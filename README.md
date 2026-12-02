@@ -55,6 +55,10 @@ const layers = rig.resolve({
 
 The fit kit handles wardrobe compatibility, depth, and sprite-frame selection. Movement, animation timing, and gameplay live in the game. Additional poses and clothing cuts require aligned artwork before they can be equipped.
 
+## Optional 3D rendering
+
+[Three.js r187](www/vendor/README.md) is bundled locally for future 3D scenes and weather effects. Its core runtime is 2.13 MB with local imports. Verify it using `python3 tools/verify_three.py`. The current city viewers use Canvas.
+
 ## Licence
 
 Repository-authored software is MIT-licensed. Geographic data retains ODbL 1.0. See [data and asset licensing](DATA-LICENSES.md).

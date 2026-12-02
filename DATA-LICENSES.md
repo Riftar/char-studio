@@ -22,3 +22,7 @@ The original regional PBF and the older Blok M sample have been removed from the
 ## Generated artwork
 
 Character and building artwork includes saved image-generation sources, prompts and authored derivatives. The relevant source folders record their creation. Submission eligibility for generated artwork depends on the recipient's asset policy.
+
+## Three.js
+
+Three.js 0.187.0 (r187), copyright Three.js Authors, is bundled under MIT in `www/vendor/three/`. Its original licence and file checksums are included. The [vendor notes](www/vendor/README.md) record its use and upstream sources.
