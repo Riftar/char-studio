@@ -1,0 +1,417 @@
+{
+  "version": 1,
+  "source": {
+    "sha256": "b35e40c8ba01f90ed4b1345537c3e8e5c5d999489feaea29908ddd3d27b4cfb6",
+    "replication_timestamp_utc": "2026-11-21T00:19:49+00:00",
+    "provider": "https://download.openstreetmap.fr/extracts/asia/indonesia/jakarta.osm.pbf",
+    "license": "ODbL-1.0",
+    "attribution": "© OpenStreetMap contributors",
+    "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "filename": "jakarta-source.osm.pbf",
+    "bundled": false
+  },
+  "crs": "OGC:CRS84",
+  "coordinate_order": [
+    "longitude",
+    "latitude"
+  ],
+  "selection": "Complete source features intersecting administrative polygons; crossing features retain exterior coordinates.",
+  "simplification": false,
+  "game_projection": {
+    "type": "local equirectangular",
+    "origin_lon_lat": [
+      106.82,
+      -6.24
+    ],
+    "radius_m": 6378137,
+    "x": "east",
+    "y": "south",
+    "unit": "metre",
+    "note": "Suggested display/game transform. Exported coordinates remain source WGS84."
+  },
+  "districts": [
+    {
+      "id": "jakarta-pusat",
+      "name": "Jakarta Pusat",
+      "boundary_relation": 7625977,
+      "bounds": [
+        106.7918334,
+        -6.229282,
+        106.8820391,
+        -6.135334
+      ],
+      "layers": {
+        "roads": {
+          "path": "roads.geojson.gz",
+          "features": 22259,
+          "bytes": 1767921,
+          "sha256": "fb9c092cc6a7bd9032c201404bc184c5971c55062f8fada84f6fc95f4f55b6ba"
+        },
+        "railways": {
+          "path": "railways.geojson.gz",
+          "features": 392,
+          "bytes": 50196,
+          "sha256": "7b384fe51f0a5a17f3c08f3380a673d1529340eaa2db53291cc9935d7926f58b"
+        },
+        "waterways": {
+          "path": "waterways.geojson.gz",
+          "features": 153,
+          "bytes": 30560,
+          "sha256": "79621eac2149d8550cd1fe9c10280e3b223a75f9f5a6b7bce78560b4fc3c0ac1"
+        },
+        "buildings": {
+          "path": "buildings.geojson.gz",
+          "features": 126884,
+          "bytes": 7595239,
+          "sha256": "9f0e502301a19e9acbff5a623d08f95d9142c83b5187faa6bbeb0144f01a8436"
+        },
+        "areas": {
+          "path": "areas.geojson.gz",
+          "features": 2547,
+          "bytes": 416934,
+          "sha256": "b860c3819a722c9e93437a9f86dbb6a8ed639c40d37e8b8c840c4f44dcf0274a"
+        },
+        "pois": {
+          "path": "pois.geojson.gz",
+          "features": 21114,
+          "bytes": 530195,
+          "sha256": "2d0bdf77e731302144ea30b361bf590d6668707a29ce0c96a8c632b2fefcd6d1"
+        },
+        "boundaries": {
+          "path": "boundaries.geojson.gz",
+          "features": 813,
+          "bytes": 261846,
+          "sha256": "bff98df952312c2473703b95c9797bf7e45bb552935ed130e0dd3c7c9290deb5"
+        },
+        "other": {
+          "path": "other.geojson.gz",
+          "features": 2382,
+          "bytes": 174168,
+          "sha256": "96064cb5890016e21ac86b4416f08fb5ed8e39aa04b58b0f3e2c27899623bee6"
+        }
+      }
+    },
+    {
+      "id": "jakarta-selatan",
+      "name": "Jakarta Selatan",
+      "boundary_relation": 5802438,
+      "bounds": [
+        106.737454,
+        -6.3650478,
+        106.86697280000001,
+        -6.2026783000000005
+      ],
+      "layers": {
+        "roads": {
+          "path": "roads.geojson.gz",
+          "features": 49343,
+          "bytes": 4135315,
+          "sha256": "51de84443b2e3659d0b663b8837bc7c01e33c0e5339a8e834517a0ab1e0f0b65"
+        },
+        "railways": {
+          "path": "railways.geojson.gz",
+          "features": 358,
+          "bytes": 43981,
+          "sha256": "9afb6a8010bda6c29b41356f490b567f658f76046ea8d2ca4162b0485a2e3b14"
+        },
+        "waterways": {
+          "path": "waterways.geojson.gz",
+          "features": 271,
+          "bytes": 95778,
+          "sha256": "ba701b26c80bb228fb5c9e57b3b72a256535a35422c27ad6b879d1aa7a962032"
+        },
+        "buildings": {
+          "path": "buildings.geojson.gz",
+          "features": 363709,
+          "bytes": 21826639,
+          "sha256": "4480a933ca0e53f1bbef343e75ea24a37b59c2344ef463eb94bb042f542f8a8e"
+        },
+        "areas": {
+          "path": "areas.geojson.gz",
+          "features": 4293,
+          "bytes": 873479,
+          "sha256": "e7f5eec805af2d36787bc107e558224dab66e46b7b0e57b8072f243fa9512b6c"
+        },
+        "pois": {
+          "path": "pois.geojson.gz",
+          "features": 22044,
+          "bytes": 632131,
+          "sha256": "cef17f8f01faed08e26d8766bfdc4e5b4e3a7d6ef775bdf2774fc86bd61d7d97"
+        },
+        "boundaries": {
+          "path": "boundaries.geojson.gz",
+          "features": 1901,
+          "bytes": 738393,
+          "sha256": "68bf213bf54ff34533ca18db48464770247ad8100008f4a76b38eca378e573f0"
+        },
+        "other": {
+          "path": "other.geojson.gz",
+          "features": 5394,
+          "bytes": 511473,
+          "sha256": "56b73ee6139627c9184acdd7ce46c580bf483d34e31138a96fa9b32f338f730d"
+        }
+      }
+    }
+  ],
+  "warnings": [
+    {
+      "type": "missing_way_nodes",
+      "id": 572997962,
+      "nodes": [
+        14389256714,
+        5490148761
+      ],
+      "tags": {
+        "highway": "living_street",
+        "lanes": "1",
+        "motorcar": "destination",
+        "motorcycle": "yes",
+        "name": "Jalan Permata Green Garden",
+        "width": "2"
+      },
+      "scope": "source-wide; excluded from export because geometry cannot be resolved"
+    },
+    {
+      "type": "missing_way_nodes",
+      "id": 1207677250,
+      "nodes": [
+        11189806128,
+        11189806127,
+        11583665264,
+        11189806126,
+        11189806125,
+        11583665260,
+        11583665261,
+        11583665262,
+        11583665263,
+        11189806128
+      ],
+      "tags": {
+        "access": "destination",
+        "amenity": "parking",
+        "parking": "surface"
+      },
+      "scope": "source-wide; excluded from export because geometry cannot be resolved"
+    },
+    {
+      "type": "incomplete_relation",
+      "id": 4448807,
+      "tags": {
+        "admin_level": "6",
+        "boundary": "administrative",
+        "name": "Pondok Aren",
+        "type": "boundary",
+        "wikidata": "Q3663172",
+        "wikipedia": "id:Pondok Aren, Tangerang Selatan"
+      },
+      "role": "outer",
+      "missing_ways": [
+        791085961,
+        791086036,
+        791086006,
+        791085933,
+        322583768,
+        319874146,
+        551936080,
+        791085934,
+        319874148,
+        791085932,
+        319664811,
+        791085930,
+        319515824,
+        319515822,
+        531515978,
+        817742739,
+        572289824,
+        791085922,
+        817742738,
+        817742737
+      ],
+      "open_chains": 2,
+      "missing_nodes": 0
+    },
+    {
+      "type": "incomplete_relation",
+      "id": 7737523,
+      "tags": {
+        "admin_level": "7",
+        "boundary": "administrative",
+        "name": "Pisangan",
+        "type": "boundary",
+        "wikidata": "Q12505680",
+        "wikipedia": "id:Pisangan, Ciputat Timur, Tangerang Selatan"
+      },
+      "role": "outer",
+      "missing_ways": [
+        540948773,
+        540948766,
+        540948759,
+        540948756
+      ],
+      "open_chains": 19,
+      "missing_nodes": 0
+    },
+    {
+      "type": "incomplete_relation",
+      "id": 10989407,
+      "tags": {
+        "admin_level": "6",
+        "boundary": "administrative",
+        "name": "Ciputat Timur",
+        "type": "boundary",
+        "wikidata": "Q3663154",
+        "wikipedia": "id:Ciputat Timur, Tangerang Selatan"
+      },
+      "role": "outer",
+      "missing_ways": [
+        791086012,
+        791085918,
+        791085963,
+        1332881879,
+        1332881878,
+        1332881876,
+        1332881877,
+        791085961,
+        540948756,
+        540948759,
+        540948766,
+        540948773,
+        791085920,
+        540893625,
+        540893623,
+        791085921
+      ],
+      "open_chains": 6,
+      "missing_nodes": 0
+    },
+    {
+      "type": "incomplete_relation",
+      "id": 11220054,
+      "tags": {
+        "admin_level": "6",
+        "boundary": "administrative",
+        "name": "Larangan",
+        "type": "boundary",
+        "wikidata": "Q3659171",
+        "wikipedia": "id:Larangan, Tangerang"
+      },
+      "role": "outer",
+      "missing_ways": [
+        817742765,
+        817742825
+      ],
+      "open_chains": 3,
+      "missing_nodes": 0
+    },
+    {
+      "type": "incomplete_relation",
+      "id": 11936685,
+      "tags": {
+        "developer": "Pembangunan Jaya",
+        "landuse": "residential",
+        "name": "Bintaro Jaya",
+        "operator": "Jaya Real Property",
+        "place": "suburb",
+        "population": "100000",
+        "population:date": "2025",
+        "source:population": "https://www.bintarojaya.id/",
+        "type": "multipolygon",
+        "website": "https://www.bintarojaya.id/",
+        "wikidata": "Q12476370",
+        "wikipedia": "id:Bintaro Jaya"
+      },
+      "role": "outer",
+      "missing_ways": [
+        876563445,
+        1459439618,
+        1459439631,
+        1523066189,
+        1410469709,
+        1410469708,
+        1410469707,
+        1410469706,
+        1410469703,
+        1410469698,
+        1391210029,
+        1410469699,
+        1410469700,
+        1410469701,
+        1410469702,
+        1410469705,
+        1410469704,
+        1459439630,
+        1523066188,
+        1459439619,
+        876563446,
+        876563450
+      ],
+      "open_chains": 1,
+      "missing_nodes": 0
+    },
+    {
+      "type": "incomplete_relation",
+      "id": 14736407,
+      "tags": {
+        "admin_level": "6",
+        "boundary": "administrative",
+        "name": "Limo",
+        "type": "boundary",
+        "wikidata": "Q2096582",
+        "wikipedia": "id:Limo, Depok"
+      },
+      "role": "outer",
+      "missing_ways": [
+        1107265494,
+        1107265493,
+        1107265495,
+        1107265492,
+        1107265500,
+        1368996091
+      ],
+      "open_chains": 5,
+      "missing_nodes": 0
+    },
+    {
+      "type": "incomplete_relation",
+      "id": 14737186,
+      "tags": {
+        "admin_level": "7",
+        "boundary": "administrative",
+        "name": "Tanah Baru",
+        "type": "boundary",
+        "wikidata": "Q12519113",
+        "wikipedia": "id:Tanahbaru, Beji, Depok"
+      },
+      "role": "outer",
+      "missing_ways": [
+        1107332495,
+        1107332511
+      ],
+      "open_chains": 2,
+      "missing_nodes": 0
+    },
+    {
+      "type": "incomplete_relation",
+      "id": 14737200,
+      "tags": {
+        "admin_level": "6",
+        "boundary": "administrative",
+        "name": "Beji",
+        "type": "boundary",
+        "wikidata": "Q2096141",
+        "wikipedia": "id:Beji, Depok"
+      },
+      "role": "outer",
+      "missing_ways": [
+        1107332514,
+        1107332488,
+        1107332489,
+        1107332508,
+        1107332495,
+        1107332511
+      ],
+      "open_chains": 4,
+      "missing_nodes": 0
+    }
+  ]
+}

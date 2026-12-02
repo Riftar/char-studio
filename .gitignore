@@ -6,3 +6,8 @@ node_modules/
 /building-studio/game-export/
 /building-studio/kit.json
 /building-studio/modules/
+
+# Geographic source archives are supplied separately.
+*.osm.pbf
+*.osm
+__pycache__/

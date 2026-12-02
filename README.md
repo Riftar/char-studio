@@ -21,9 +21,7 @@ From this repository root, install dependencies with `npm ci`, then run `npm run
 
 ## City layout assets
 
-The [City Layout inputs](city-layout/README.md) include SimLife’s full Jakarta
-map extract and a small Blok M example with connected streets and a map of
-areas to keep clear.
+The [City Layout inputs](city-layout/README.md) include independently generated fictional districts for offline compiler tests and optional [Jakarta Pusat and Jakarta Selatan layers](city-layout/examples/jakarta-pusat-selatan/README.md) for geographically recognizable game scenes. The original regional source archive and older Blok M source sample have been removed. The city fixture tools and map viewers run with Python and browser APIs. See [licensing and provenance](DATA-LICENSES.md) for the MIT code licence and ODbL geographic data.
 
 ## Animation
 
@@ -56,3 +54,7 @@ const layers = rig.resolve({
 ```
 
 The fit kit handles wardrobe compatibility, depth, and sprite-frame selection. Movement, animation timing, and gameplay live in the game. Additional poses and clothing cuts require aligned artwork before they can be equipped.
+
+## Licence
+
+Repository-authored software is MIT-licensed. Geographic data retains ODbL 1.0. See [data and asset licensing](DATA-LICENSES.md).

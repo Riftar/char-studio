@@ -1,50 +1,32 @@
-# City layout assets
+# City layout inputs
 
-This folder contains the full Jakarta source used by SimLife and one small
-Blok M example for a future Char Studio City Layout module.
+The city module has two bundled inputs.
 
-| Asset | Purpose |
-| --- | --- |
-| [Full Jakarta extract](map-data/jakarta-source.osm.pbf) | The complete regional OpenStreetMap snapshot used by SimLife. Use it to select other neighborhoods in a later iteration. |
-| [Source checksum](map-data/SHA256SUMS) | SHA-256 of the unchanged 79,810,021-byte PBF. Verify it from `city-layout/map-data` with `shasum -a 256 -c SHA256SUMS`. |
-| [Blok M sample](examples/blok-m/layout.json) | A 431 × 389 m example around Taman Martha Tiahahu with streets, map-edge road connections, existing footprints, and a placement mask. |
-| [Example map](examples/blok-m/preview.png) | Static inspection view of the same input layers. |
+- [Seroja and Rimbun](examples/fictional-jakarta/README.md) are independently generated fictional districts for offline compiler development and automated checks. Their authored geometry and fixtures use the MIT licence.
+- [Jakarta Pusat and Jakarta Selatan](examples/jakarta-pusat-selatan/README.md) preserve the original mapped geometry, tags and IDs for geographically recognizable game scenes. These derived map layers retain the OpenStreetMap ODbL licence and attribution.
 
-## Sample format
+The original regional PBF and the older Blok M source sample have been removed from the current tree. The geographic input is optional. The synthetic fixture generator and its checks run without it.
 
-The sample uses local metres, with (0, 0) at the northwest corner,
-x increasing east and y increasing south. Its WGS84 bounding box is
-`106.7969,-6.2449,106.8008,-6.2414`, in west, south, east, north order.
+## Offline session entry point
 
-- `roads.nodes` holds points keyed by node ID. `roads.edges` holds references
-  to both endpoint IDs, road class, relative grade, source direction, and any
-  recorded access tags. Shared IDs encode junctions. Use the boundary portals
-  as candidate links to neighboring chunks. The graph stores source topology
-  and tags for later development of game routing.
-- `areas[].polygons` holds closed outer rings followed by any inner rings.
-  Area kinds include mapped parks, green space, plazas, civic grounds, water,
-  and existing buildings. Some outlines extend beyond the example boundary.
-- `clearance.rows_hex` is a row-major 8 m grid. Each cell is one byte encoded
-  in two hex digits. Bits are road 1, rail 2, water 4, open or reserved land 8,
-  and building 16. Values can overlap. A zero cell is a candidate for manual
-  review. Actual placement still needs parcel and entrance checks.
-- `street_profiles` defines design widths and setbacks for the sample.
-  They are planning defaults. `building_palettes` lists compatible Char
-  Studio building family IDs for future placement.
+Requires Python 3.9 or newer. From the repository root:
 
-For a first generator iteration, preserve the reserved land, place a
-Building Studio footprint inside a contiguous group of candidate cells, and
-verify that its entrance connects to the street graph.
+```sh
+python3 city-layout/tools/generate_fictional_jakarta.py
+python3 city-layout/tools/verify_fictional_jakarta.py
+python3 -m unittest discover -s city-layout/tools -p 'test_*.py' -v
+python3 city-layout/tools/verify_jakarta.py
+python3 -m http.server 8044 --bind 127.0.0.1
+```
 
-## Source and attribution
+Open the synthetic map at <http://127.0.0.1:8044/city-layout/examples/fictional-jakarta/index.html> or the optional geographic preview at <http://127.0.0.1:8044/city-layout/examples/jakarta-pusat-selatan/index.html>.
 
-The PBF is copied byte-for-byte from the Jakarta archive used by the
-[SimLife 2026-11-21 data release](https://github.com/Riftar/simlife/releases/tag/data-2026-11-21).
-The original regional extract provider is
-[OpenStreetMap France](https://download.openstreetmap.fr/extracts/asia/indonesia/jakarta.osm.pbf).
-Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
-available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
-The example uses data derived from the same extract.
+The city fixtures, viewers and listed checks use Python's standard library and browser APIs. They require no package installation or external map service. Older character and building asset authoring commands documented in the root README use Node.js and Sharp.
 
-Use fictional map fixtures for the project submission described in the
-RCS form, which excludes third-party data.
+## Geographic provenance
+
+The derived layers use a Jakarta snapshot with replication timestamp 2026-11-21T00:19:49Z. The regional extract provider is OpenStreetMap France. The original source checksum and per-layer checksums remain in the geographic manifest. A previous full source comparison is recorded in its verification report. Source comparison can be repeated when the exact PBF is supplied separately with `--source`.
+
+Map data © OpenStreetMap contributors, under the Open Data Commons Open Database License 1.0. The [repository licensing notes](../DATA-LICENSES.md) identify the applicable files and source links.
+
+The full incremental city compiler remains a development milestone. These inputs provide roads, reserved areas, parcels or mapped footprints, and inspection tools for that work.
