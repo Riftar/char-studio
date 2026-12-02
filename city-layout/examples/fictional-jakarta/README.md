@@ -33,4 +33,4 @@ All coordinates, road connections, boundaries, names and footprints are construc
 
 These are stylized fictional districts. Their street topology and administrative boundaries do not reproduce Jakarta. North–south ordering, civic space, development density and broad street character express the requested inspiration. No geographic correspondence or measured similarity is claimed. The regular block construction deliberately provides predictable parcels for compiler tests.
 
-The generated JSON, SVG and viewer are original fixtures licensed under the included MIT licence. The separate real Jakarta extract and its Blok M derivative retain their existing ODbL attribution.
+The generated JSON, SVG and viewer are original fixtures licensed under the included MIT licence.

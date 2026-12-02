@@ -21,7 +21,7 @@ From this repository root, install dependencies with `npm ci`, then run `npm run
 
 ## City layout assets
 
-The [City Layout inputs](city-layout/README.md) include independently generated fictional districts for offline compiler tests and optional [Jakarta Pusat and Jakarta Selatan layers](city-layout/examples/jakarta-pusat-selatan/README.md) for geographically recognizable game scenes. The original regional source archive and older Blok M source sample have been removed. The city fixture tools and map viewers run with Python and browser APIs. See [licensing and provenance](DATA-LICENSES.md) for the MIT code licence and ODbL geographic data.
+The [City Layout inputs](city-layout/README.md) provide independently generated fictional districts for offline compiler development. The authored fixtures include roads, reserved parks and water, parcels, footprints and entrance paths. The fixture tools and map viewer run with Python and browser APIs. See [licensing and provenance](DATA-LICENSES.md) for the code, authored fixtures, artwork and bundled Three.js runtime.
 
 ## Animation
 
@@ -61,4 +61,4 @@ The fit kit handles wardrobe compatibility, depth, and sprite-frame selection. M
 
 ## Licence
 
-Repository-authored software is MIT-licensed. Geographic data retains ODbL 1.0. See [data and asset licensing](DATA-LICENSES.md).
+Repository-authored software and synthetic city fixtures are MIT-licensed. See [data and asset licensing](DATA-LICENSES.md) for artwork provenance and the bundled Three.js MIT notice.

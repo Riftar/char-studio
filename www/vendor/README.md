@@ -2,7 +2,7 @@
 
 Three.js 0.187.0 (r187) is bundled under `three/` for future 3D rendering. The two upstream JavaScript files are unmodified and total 2,133,699 bytes. The included MIT licence and manifest record their source URLs, sizes and SHA-256 checksums.
 
-The current city map viewers use Canvas. Three.js can be imported by a future 3D or weather view without loading it on the existing maps. All runtime imports resolve to local files. No npm installation, Node.js runtime or CDN is required to use this browser dependency.
+The current synthetic city map viewer uses SVG. Three.js can be imported by a future 3D or weather view without loading it on the existing maps. All runtime imports resolve to local files. No npm installation, Node.js runtime or CDN is required to use this browser dependency.
 
 From a page at the repository root, import it as follows:
 
